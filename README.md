@@ -1,2 +1,3 @@
 # kali-medusa-authentication-audit
-Projeto de Segurança da Informação - Auditoria de autenticação com Kali Linux e Medusa
+
+Laboratório prático de cibersegurança utilizando Kali Linux, Medusa, Metasploitable 2 e DVWA para estudar vulnerabilidades de autenticação, força bruta, password spraying e medidas de mitigação de segurança.
